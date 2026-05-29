@@ -33,3 +33,5 @@ resource "google_compute_network" "vpc" {
   name                    = "test"
   auto_create_subnetworks = false
 }
+
+new line
